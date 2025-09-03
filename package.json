@@ -25,7 +25,8 @@
     "stripe": "^14.9.0",
     "openai": "^4.20.1",
     "lucide-react": "^0.263.1",
-    "clsx": "^2.0.0"
+    "clsx": "^2.0.0",
+    "pino-pretty": "^10.2.0"
   },
   "devDependencies": {
     "@types/node": "^20",

@@ -1,9 +1,10 @@
 import OpenAI from 'openai';
 
-export const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY || process.env.OPENROUTER_API_KEY,
-  baseURL: "https://openrouter.ai/api/v1",
-  dangerouslyAllowBrowser: true,
+export const openai = new OpenAI({ 
+  // make sure to use env variables for OPENROUTER_API_KEY or OPENAI_API_KEY
+  apiKey: process.env.OPENAI_API_KEY || process.env.OPENROUTER_API_KEY || '', 
+  baseURL: "https://openrouter.ai/api/v1", 
+  dangerouslyAllowBrowser: true, 
 });
 
 export const analyzeAudioForSamples = async (audioData: string) => {
