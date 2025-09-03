@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "RemixRights",
+    "subtitle": "Built with Zara",
+    "description": "RemixRights is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app",
+    "splashImageUrl": "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app/image.png",
+    "tagline": "RemixRights",
+    "screenshotUrls": [
+      "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app/screenshot.png",
+      "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://09921e79e81c4ba98fa244cb33009828-7y5v-bb6uckekv-vistara.vercel.app/api/webhook"
+  }
+}

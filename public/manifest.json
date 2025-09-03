@@ -1,0 +1,14 @@
+{
+  "name": "RemixRights",
+  "description": "RemixRights is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://09921e79-e81c-4ba9-8fa2-44cb33009828.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "RemixRights",
+      "description": "RemixRights is a Base Mini App built with Zara.",
+      "url": "https://09921e79-e81c-4ba9-8fa2-44cb33009828.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
